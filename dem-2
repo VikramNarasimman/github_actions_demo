@@ -1,0 +1,17 @@
+linux-check:
+
+  runs-on: ubuntu-latest
+
+  steps:
+
+    - name: checkout code
+      uses: actions/checkout@v2
+
+    - name: run a one-line script
+      run: echo Hello, world! 
+
+    - name: check hostname
+      run: hostname
+
+    - name: check OS
+      run: uname -a
